@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report Page</title>
+</head>
+<body>
+    <h1>Report Disaster</h1>
+<body style="background-color: lightpink; text-align:center;"
+
+<form method="POST">
+    {% csrf_token %}
+    <textarea name="report" placeholder="Enter disaster details"></textarea><br><br>
+
+    <form method="post">
+        {% csrf_token %}
+        <input type="text" placeholder="Enter location"><br><br>
+        <textarea placeholder="Describe the disaster"></textarea><br><br>
+        <button type="submit">Submit Report</button>
+    </form>
+</body>
+</html>

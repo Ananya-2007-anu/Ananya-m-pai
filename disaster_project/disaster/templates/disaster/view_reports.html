@@ -1,0 +1,57 @@
+<style>
+    body {
+        background-color: #bcaabc; /* beige (NOT blue) */
+    }
+
+    .container {
+        text-align: center;
+        margin-top: 50px;
+    }
+
+    .report-box {
+        border: 1px solid #333;
+        padding: 10px;
+        margin: 10px auto;
+        width: 300px;
+        background-color: #fff;
+    }
+
+    .btn {
+        margin-top: 20px;
+        display: inline-block;
+        padding: 8px 15px;
+        background-color: #f4d1eb;
+        color: white;
+        text-decoration: none;
+    }
+</style>
+
+<div class="container">
+
+    <h2>All Reports</h2>
+
+    <!-- ✅ TOTAL COUNT -->
+    <h3>Total Reports: {{ reports|length }}</h3>
+
+    {% for r in reports %}
+        <div class="report-box">
+            <p><b>Name:</b> {{ r.name }}</p>
+            <p><b>Location:</b> {{ r.location }}</p>
+            <p><b>Description:</b> {{ r.description }}</p>
+        </div>
+    {% empty %}
+        <p>No reports available</p>
+    {% endfor %}
+    <!DOCTYPE html>
+<html>
+<head>
+    <title>View Reports</title>
+</head>
+<body style="background-color: lightblue; text-align:center;">
+
+
+
+    <!-- ✅ BACK BUTTON -->
+    <a href="{% url 'home' %}" class="btn">⬅ Back to Home</a>
+
+</div>
